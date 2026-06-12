@@ -6,7 +6,7 @@ Este é um projeto prático desenvolvido em Python que funciona como um sistema 
 🚀 Funcionalidades do Sistema
 
 Listagem Dinâmica: Exibe todas as tarefas cadastradas com seus respectivos status (Concluída ou Pendente).
-Controle de Status: Permite marcar tarefas como concluídas visualmente utilizando o marcador `[X]`.
+Controle de Status: Permite marcar tarefas como concluídas visualmente utilizando o marcador X.
 Remoção Segura: Permite a exclusão de tarefas da lista com atualização instantânea do arquivo de texto.
 Tratamento de Exceções e Mensagens: Validação de dados integrada para impedir que entradas incorretas quebrem a execução do sistema, utilizando caixas de diálogo (*pop-ups* de aviso).
 
@@ -15,7 +15,7 @@ Tratamento de Exceções e Mensagens: Validação de dados integrada para impedi
 🛠️ Tecnologias Utilizadas
 
 Linguagem:** Python 3
-Interface Gráfica (GUI):Biblioteca nativa `tkinter`
+Interface Gráfica (GUI):Biblioteca nativa (tkinter)
 
 
 ---
